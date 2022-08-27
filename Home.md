@@ -1,4 +1,6 @@
-Welcome to the autolist.nvim wiki!
+Welcome to the `autolist.nvim` wiki!
 
-# Usage
-[generic lists (markdown type lists)](generic.md)
+`autolist.nvim` was released on 16 Aug 2022.
+
+# Table of Contents
+- [Usage](Usage)
