@@ -41,9 +41,28 @@ When you are finished your sub-topic, dedenting is as simple as `<c-d>`, which i
 ```
 When you press `<c-d>`, the list changes to this:
 ```
-(| indicates the cursor)
 1. an ordered list
 	- a sub-topic
 2. |
 ```
 Notice that the list marker was automatically changed to fit the logical flow of the list, and was also renumbered.
+
+Lastly, when you are finished the list, press `<CR>` on an empty list marker, and the list marker will be deleted. With the most recent example, the below is the result of the `enter` key:
+```
+1. an ordered list
+	- a sub-topic
+
+|
+```
+
+#### All mappings
+##### Insert mode
+- `<CR>`: autocompletes list entry or deletes empty list entry. Configured with `config.create_enter_mapping`.
+- `<c-t>`: indents the line, context aware relist
+- `<c-d>`: dedents the line, context aware relist
+- `<c-r>`: inverts the list marker (ol -> ul, ul -> ol). Configured with `config.invert_ul_mapping`.
+
+##### Normal mode
+- `o`: Adds a new list entry. Configured with `config.new_entry_on_o`
+- `>>`: indents the line, context aware relist
+- `<<`: dedents the line, context aware relist
