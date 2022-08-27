@@ -4,4 +4,4 @@ Welcome to the `autolist.nvim` wiki!
 
 # Table of Contents
 - [**Usage**](Usage)
-	- [Generic lists](Usage#Generic lists)
+	- [Generic lists](Usage#generic-lists)
