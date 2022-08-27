@@ -66,3 +66,4 @@ Lastly, when you are finished the list, press `<CR>` on an empty list marker, an
 - `o`: Adds a new list entry. Configured with `config.new_entry_on_o`
 - `>>`: indents the line, context aware relist
 - `<<`: dedents the line, context aware relist
+- `dd`: deletes the line, context aware relist
