@@ -4,7 +4,7 @@
 1. [Generic lists](Usage#generic-lists)
 
 ### Definitions
-1. [Lists](Definitions#lists)
+1. [Some list concepts](Definitions#lists)
 
 ### Configuration
 1. [Setup](Configuration#setup)
