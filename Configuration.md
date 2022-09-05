@@ -95,7 +95,7 @@ Misc:
 - `fill`: The pattern for the checkbox fill.
 - To make checkboxes look like `(-)`, make `left = "%("`, `right = "%)`, `fill = "%-"`. Search for lua patterns on how to configure the patterns.
 
-### Preloaded options
+### Preloaded lists
 ```
 local preloaded_lists = {
 	unordered = "[-+*]",

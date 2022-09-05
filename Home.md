@@ -5,6 +5,8 @@ Welcome to the `autolist.nvim` wiki!
 # Table of Contents
 - [**Usage**](Usage)
 	- [Generic lists](Usage#generic-lists)
+- [**Definitions**](Definitions)
+	- [Some list concepts](Definitions#lists)
 - [**Configuration**](Configuration)
 	-	[Setup](Configuration#setup)
 	-	[Default options](Configuration#default-options)

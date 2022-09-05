@@ -23,6 +23,7 @@ Generic lists are markdown type lists and they usually look like this:
 - [ ] this is a checkbox
 - [x] they can be filled
 * [ ] they start with unordered list markers
+1. [ ] or they can be ordered lists
 ```
 
 Start your list with your list marker, for example for an ordered list it would start with `1. `, and type in your content. When you are done, simply press `<CR>` (`enter`) and a new list entry will be created (this applies across all indents).
@@ -58,12 +59,11 @@ Lastly, when you are finished the list, press `<CR>` on an empty list marker, an
 #### All mappings
 ##### Insert mode
 - `<CR>`: autocompletes list entry or deletes empty list entry. Configured with `config.create_enter_mapping`.
-- `<c-t>`: indents the line, context aware relist
-- `<c-d>`: dedents the line, context aware relist
+- `<c-t>`: indents the line, context aware relist. Built in mapping.
+- `<c-d>`: dedents the line, context aware relist. Built in mapping.
 - `<c-r>`: inverts the list marker (ol -> ul, ul -> ol). Configured with `config.invert_ul_mapping`.
 
 ##### Normal mode
 - `o`: Adds a new list entry. Configured with `config.new_entry_on_o`
 - `>>`: indents the line, context aware relist
 - `<<`: dedents the line, context aware relist
-- `dd`: deletes the line, context aware relist
