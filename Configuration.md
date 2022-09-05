@@ -85,4 +85,22 @@ Misc:
 	- You can see a few preloaded options in the default configuration such as "unordered" and "digit", of which the full set you can find in the #preloaded-lists header.
 - `filetypes`:
 	- As explained before, each list group inside the `filetypes` table corresponds to a list group inside the `preloaded` table. For each list group in `filetypes`, you can put the filetypes that this list group is activated for. For example, in the default configuration, the `latex` list group is activated for `tex` files and `plaintex` files.
-	- **IMPORTANT**: You must put the *file name* for the filetype, not the *file extension*. To get the "file name", it is just `:set filetype?` or `:se ft?`.
+	- --IMPORTANT--: You must put the -file name- for the filetype, not the -file extension-. To get the "file name", it is just `:set filetype?` or `:se ft?`.
+
+`recal_hooks`: Configures what functions recalculate the list at the end of their execution
+
+`checkbox`: Configures the options for checkboxes
+- `left`: The pattern for the left checkbox delimiter.
+- `right`: The pattern for the right checkbox delimiter.
+- `fill`: The pattern for the checkbox fill.
+- To make checkboxes look like `(-)`, make `left = "%("`, `right = "%)`, `fill = "%-"`. Search for lua patterns on how to configure the patterns.
+
+### Preloaded options
+```
+local preloaded_lists = {
+	unordered = "[-+*]",
+	digit = "%d+[.)]",
+	ascii = "%a[.)]",
+	latex_item = "\\item"
+}
+```
