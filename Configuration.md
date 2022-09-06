@@ -9,7 +9,7 @@ require('autolist').setup({
 })
 ```
 ## Default Options
-```
+```lua
 local default_config = {
 	enabled = true,
 	create_enter_mapping = true,
@@ -96,7 +96,7 @@ Misc:
 - To make checkboxes look like `(-)`, make `left = "%("`, `right = "%)`, `fill = "%-"`. Search for lua patterns on how to configure the patterns.
 
 ### Preloaded lists
-```
+```lua
 local preloaded_lists = {
 	unordered = "[-+*]",
 	digit = "%d+[.)]",
