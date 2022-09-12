@@ -23,6 +23,7 @@ local default_config = {
 	invert = {
 		mapping = "<c-r>",
 		normal_mapping = "",
+		indent = false,
 		toggles_checkbox = true,
 		ul_marker = "-",
 		ol_incrementable = "1",
@@ -77,6 +78,7 @@ Misc:
 `invert`: Inverts the list type (`ol -> ul`, `ul -> ol`, `[ ] -> [x]`)
 - `mapping`: the mapping to activate the invert function in **INSERT** mode
 - `normal_mapping`: the mapping to activate the invert function in **NORMAL** mode
+- `indent`: when on the top level list, pressing invert inverts the list and indents it. Think about it.
 
 `lists`: Configures the list behaviors
 - `preloaded`: This is a list of preloaded lua patterns.
