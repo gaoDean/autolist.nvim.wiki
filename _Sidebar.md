@@ -11,5 +11,6 @@
 2. [Default options](Configuration#default-options)
 3. [Options Explanation](Configuration#options-explanation)
 
-### Troubleshooting
-1. [Mapping conflicts](Troubleshooting#mapping-conflicts)
+### Other
+1. [Frequently asked questions](Faq#frequently-asked-questions)
+2. [Mapping conflicts](Troubleshooting#mapping-conflicts)

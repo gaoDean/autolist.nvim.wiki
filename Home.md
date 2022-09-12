@@ -15,5 +15,6 @@ Welcome to the `autolist.nvim` wiki!
 	- [Default options](Configuration#default-options)
 	- [Options Explanation](Configuration#options-explanation)
 
-- [**Troubleshooting**](Troubleshooting)
+- [**Other**](Other)
+	- [Frequently asked questions](Faq#frequently-asked-questions)
 	- [Mapping conflicts](Troubleshooting#mapping-conflicts)
