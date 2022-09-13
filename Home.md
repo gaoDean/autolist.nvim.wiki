@@ -18,3 +18,4 @@ Welcome to the `autolist.nvim` wiki!
 - [**Other**](Other)
 	- [Frequently asked questions](Faq#frequently-asked-questions)
 	- [Mapping conflicts](Troubleshooting#mapping-conflicts)
+	- [Duplicate bullets on CR](Troubleshooting#duplicate-bullets-on-cr)

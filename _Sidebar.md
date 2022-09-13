@@ -14,3 +14,4 @@
 ### Other
 1. [Frequently asked questions](Faq#frequently-asked-questions)
 2. [Mapping conflicts](Troubleshooting#mapping-conflicts)
+3. [Duplicate bullets on CR](Troubleshooting#duplicate-bullets-on-cr)
