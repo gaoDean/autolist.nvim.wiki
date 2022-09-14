@@ -57,11 +57,12 @@ Lastly, when you are finished the list, press `<CR>` on an empty list marker, an
 ```
 
 #### All mappings
+The following can be configured with `config.insert_hooks` and `config.normal_hooks`
 ##### Insert mode
-- `<CR>`: autocompletes list entry or deletes empty list entry. Configured with `config.create_enter_mapping`.
-- `<c-t>`: indents the line, context aware relist. Built in mapping.
-- `<c-d>`: dedents the line, context aware relist. Built in mapping.
-- `<c-r>`: inverts the list marker (ol -> ul, ul -> ol). Configured with `config.invert_ul_mapping`.
+- `<CR>`: autocompletes list entry or deletes empty list entry.
+- `<c-t>` or `<tab>`: indents the line, context aware relist.
+- `<c-d>` or `<s-tab>`: dedents the line, context aware relist.
+- `<c-r>`: inverts the list marker (ol -> ul, ul -> ol).
 
 ##### Normal mode
 - `o`: Adds a new list entry. Configured with `config.new_entry_on_o`
