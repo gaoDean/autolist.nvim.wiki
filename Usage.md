@@ -57,7 +57,7 @@ Lastly, when you are finished the list, press `<CR>` on an empty list marker, an
 ```
 
 #### All mappings
-The following can be configured with `config.insert_hooks` and `config.normal_hooks`
+The following can be configured with `config.insert_mappings` and `config.normal_mappings`
 ##### Insert mode
 - `<CR>`: autocompletes list entry or deletes empty list entry.
 - `<c-t>` or `<tab>`: indents the line, context aware relist.
