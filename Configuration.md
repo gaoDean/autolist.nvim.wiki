@@ -63,8 +63,8 @@ local default_config = {
 		detab = { "<c-d>" },
 		recal = { "<c-z>" },
 		indent = {
-			"<tab>+('>>')",
-			"<s-tab>+('<<')",
+			"<tab>+[catch]('>>')",
+			"<s-tab>+[catch]('<<')",
 		},
 	},
 	normal_mappings = {
@@ -114,6 +114,7 @@ Misc:
 - It is important to have the **key** as the **function name**, and the **value** as a **table of mappings**.
 - Another example is `o` is bound to `new()` as a NORMAL mode mapping, and `O` is bound to `new()` as well, but the `+()` means that anything inside the brackets are passed to the function.
 - For `O`, it passes `true`, so the function turns to `new(true)`, which in this case lets the function know that the user wants a bullet point before the current line.
+- You can also combine the `[catch]` and the `(arguments)`, as seen in the tab mappings.
 - To disable or enable mappings, just set the original mappings to `{}`, and add your own mappings.
 
 ### Preloaded lists
