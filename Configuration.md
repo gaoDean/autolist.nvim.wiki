@@ -68,13 +68,14 @@ local default_config = {
 		},
 	},
 	normal_mappings = {
-		new = {
-			"o",
-			"O+(true)",
+		new = { "o" },
+		new_before = { "O" },
+		normal_recal = {
+			"dd",
+			"p"
 		},
 		tab = { ">>" },
 		detab = { "<<" },
-		recal = { "dd" },
 	},
 }
 ```
@@ -91,6 +92,7 @@ Misc:
 
 `invert`: Inverts the list type (`ol -> ul`, `ul -> ol`, `[ ] -> [x]`)
 - `indent`: when on the top level list, pressing invert inverts the list and indents it. Think about it.
+- Dot repeat is also available for inverting in normal mode
 
 `lists`: Configures the list behaviors
 - `preloaded`: This is a list of preloaded lua patterns.
