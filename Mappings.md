@@ -1,13 +1,12 @@
 ## Recommended
 Here are the recommended mappings to put in your config:
 ```lua
-function create_mapping_hook(mode, mapping, hook, capture)
+function create_mapping_hook(mode, mapping, hook, alias)
   vim.keymap.set(
     mode,
     mapping,
     function(motion)
-      if capture then mapping = "" end
-      local keys = hook(motion, mapping)
+      local keys = hook(motion, alias or mapping)
       if not keys then keys = "" end
       return keys
     end,
@@ -16,9 +15,9 @@ function create_mapping_hook(mode, mapping, hook, capture)
 end
 
 create_mapping_hook("i", "<cr>", require("autolist").new)
-create_mapping_hook("i", "<c-t>", require("autolist").indent)
-create_mapping_hook("i", "<c-d>", require("autolist").indent)
-create_mapping_hook("i", "dd", require("autolist").force_recalculate)
+create_mapping_hook("i", "<tab>", require("autolist").indent)
+create_mapping_hook("i", "<s-tab>", require("autolist").indent, "<c-d>")
+create_mapping_hook("n", "dd", require("autolist").force_recalculate)
 create_mapping_hook("n", "o", require("autolist").new)
 create_mapping_hook("n", "O", require("autolist").new_before)
 create_mapping_hook("n", ">>", require("autolist").indent)
@@ -52,9 +51,9 @@ create_mapping_hook("i", "<cr>", require("autolist").new)
 ```
 It starts with the helper function, then the mode, mapping and the hook function. With the above mapping, it runs `autolist.new` **after** `<cr>` is pressed.
 
-The `capture` argument captures the mapping, for example in the below mapping, `<leader>x` is captured and does not continue. In the above mapping, `<cr>` is run **before** the `autolist.new` function, whereas in the below one, `autolist.invert_entry` **is** run but `<leader>x` **does not** run.
+The `alias` argument converts the `mapping` to `alias` when passing to the function, for example in the below mapping, `<s-tab>` is captured and converted to `<c-d>` to pass to the function.
 ```lua
-create_mapping_hook("n", "<leader>x", require("autolist").invert_entry, true)
+create_mapping_hook("i", "<s-tab>", require("autolist").indent, "<c-d>")
 ```
 
 That's basically it.
