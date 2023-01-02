@@ -47,35 +47,10 @@ local default_config = {
 			},
 		},
 	},
-	recal_function_hooks = {
-		"invert",
-		"new",
-	},
 	checkbox = {
 		left = "%[",
 		right = "%]",
 		fill = "x",
-	},
-	insert_mappings = {
-		invert = { "<c-r>+[catch]" },
-		new = { "<CR>" },
-		tab = { "<c-t>" },
-		detab = { "<c-d>" },
-		recal = { "<c-z>" },
-		indent = {
-			"<tab>+[catch]('>>')",
-			"<s-tab>+[catch]('<<')",
-		},
-	},
-	normal_mappings = {
-		new = { "o" },
-		new_before = { "O" },
-		normal_recal = {
-			"dd",
-			"p"
-		},
-		tab = { ">>" },
-		detab = { "<<" },
 	},
 }
 ```
@@ -110,14 +85,6 @@ Misc:
 - `right`: The pattern for the right checkbox delimiter.
 - `fill`: The pattern for the checkbox fill.
 - To make checkboxes look like `(-)`, make `left = "%("`, `right = "%)`, `fill = "%-"`. Search for lua patterns on how to configure the patterns.
-
-`insert_mappings` and `normal_mappings`: Configures the mappings for insert mode and normal mode
-- For example in INSERT mode, `<c-r>` is bound to the `invert()` function, and the addition of `+[catch]` just means that `<c-r>` won't be executed, it will be caught.
-- It is important to have the **key** as the **function name**, and the **value** as a **table of mappings**.
-- Another example is `o` is bound to `new()` as a NORMAL mode mapping, and `O` is bound to `new()` as well, but the `+()` means that anything inside the brackets are passed to the function.
-- For `O`, it passes `true`, so the function turns to `new(true)`, which in this case lets the function know that the user wants a bullet point before the current line.
-- You can also combine the `[catch]` and the `(arguments)`, as seen in the tab mappings.
-- To disable or enable mappings, just set the original mappings to `{}`, and add your own mappings.
 
 ### Preloaded lists
 ```lua
