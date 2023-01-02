@@ -11,6 +11,7 @@ Welcome to the `autolist.nvim` wiki!
 	- [Some list concepts](Definitions#lists)
 
 - [**Configuration**](Configuration)
+	- [Mappings](Mappings#recommended)
 	- [Setup](Configuration#setup)
 	- [Default options](Configuration#default-options)
 	- [Options Explanation](Configuration#options-explanation)
