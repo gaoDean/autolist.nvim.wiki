@@ -20,7 +20,7 @@ Most of the mappings you'll create will look like this:
 ```lua
 create_mapping_hook("i", "<cr>", require("autolist").new)
 ```
-It starts with the helper function, then the mode, mapping and the hook function. With the above mapping, it runs `autolist.new` when `<cr>` is pressed.
+It starts with the helper function, then the mode, mapping and the hook function. With the above mapping, it runs `autolist.new` *after* `<cr>` is pressed.
 
 The `capture` argument captures the mapping, for example in the below mapping, `<leader>x` is captured and does not continue. In the above mapping, `<cr>` is run *before* the `autolist.new` function, whereas in this one, `<leader>x` is not run at all.
 ```lua
